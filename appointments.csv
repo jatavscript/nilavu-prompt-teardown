@@ -1,0 +1,6 @@
+appointment_id,patient_name,phone,dob,pin_code,doctor,visit_date,test_ordered
+A101,Asha Nair,9000000001,1992-04-12,682001,Dr. Menon,2026-11-10,CBC
+A102,Rohan Das,9000000002,1985-09-23,682011,Dr. Iyer,2026-11-10,HbA1c
+A103,Meera Pillai,9000000003,2016-11-13,682018,Dr. Kurian,2026-11-11,Lipid Profile
+A104,Vikram Varma,9000000004,1970-01-30,682020,Dr. Menon,2026-11-11,TSH
+A105,Sana George,9000000005,2001-07-05,682001,Dr. Iyer,2026-11-12,Vitamin D

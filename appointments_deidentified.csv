@@ -1,0 +1,6 @@
+appointment_id,doctor,visit_date,test_ordered,birth_year,pin_prefix
+A101,Dr. Menon,2026-11-10,CBC,1992,682XXX
+A102,Dr. Iyer,2026-11-10,HbA1c,1985,682XXX
+A103,Dr. Kurian,2026-11-11,Lipid Profile,2016,682XXX
+A104,Dr. Menon,2026-11-11,TSH,1970,682XXX
+A105,Dr. Iyer,2026-11-12,Vitamin D,2001,682XXX
